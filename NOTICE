@@ -1,0 +1,28 @@
+Zephyr RTOS Course-Based Personal Portfolio
+==========================================
+
+This portfolio includes source from:
+
+  https://github.com/niekiran/mastering-zephyr
+
+Upstream commit:
+  591e398b90159d6d0aa50d24d84aff6b7c4612a8
+
+The upstream work is distributed under Apache License 2.0. See LICENSE.
+Original copyright and SPDX notices in retained source files are preserved.
+
+Portfolio changes:
+- Root README replaced for Glenn Frey Olamit's personal, course-based
+  portfolio presentation.
+- Original upstream README preserved as docs/UPSTREAM_README.md.
+- Portfolio documentation added under docs/.
+- Upstream local editor settings containing machine-specific paths excluded.
+- No intentional changes to retained application, driver, board, Devicetree,
+  CMake, Kconfig, library, test, or script source files.
+
+Course foundation:
+  Mastering Zephyr RTOS with DeviceTree and Board Bring Up
+  FastBit Embedded Brain Academy / Fastbit Embedded Technologies / Kiran Nayak
+
+This notice documents portfolio packaging changes and does not claim ownership
+of the upstream course source.
